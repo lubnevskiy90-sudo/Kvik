@@ -1,0 +1,2 @@
+# Quickheat Inspector 0.1
+Read-only Android head-unit inventory. Build via GitHub Actions (included workflow), or Gradle 8.9 `gradle assembleDebug` with Android SDK and Java 17. Install APK on head unit, scan and copy report. No network permission, no root, no serial port opening, no CAN messages. Package metadata and /dev names only; visibility and access depend on Android and vendor restrictions. Report includes installed package names; review before sharing. Not compiled or tested on hardware here.
